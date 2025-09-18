@@ -1,0 +1,9 @@
+[
+  "cctv-forensic-tool/README.md",
+  "cctv-forensic-tool/docker/Dockerfile.cpu",
+  "cctv-forensic-tool/notebooks/01_preprocess_and_buftool.ipynb",
+  "cctv-forensic-tool/notebooks/02_detector_tracking_demo.ipynb",
+  "cctv-forensic-tool/requirements.txt",
+  "cctv-forensic-tool/src/forensics/buftool_wrapper.py",
+  "cctv-forensic-tool/streamlit_app/app.py"
+]

@@ -1,0 +1,45 @@
+{
+  "tracks": {
+    "1": {
+      "class": "car",
+      "samples": 4
+    },
+    "2": {
+      "class": "truck",
+      "samples": 2
+    },
+    "3": {
+      "class": "car",
+      "samples": 3
+    },
+    "4": {
+      "class": "person",
+      "samples": 3
+    },
+    "5": {
+      "class": "car",
+      "samples": 2
+    },
+    "6": {
+      "class": "truck",
+      "samples": 5
+    },
+    "7": {
+      "class": "truck",
+      "samples": 4
+    },
+    "8": {
+      "class": "car",
+      "samples": 4
+    },
+    "9": {
+      "class": "person",
+      "samples": 2
+    },
+    "10": {
+      "class": "bus",
+      "samples": 2
+    }
+  },
+  "frames_processed": 10
+}

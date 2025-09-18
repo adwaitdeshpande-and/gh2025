@@ -1,0 +1,397 @@
+{
+  "tracks": {
+    "tracks": {},
+    "1": [
+      {
+        "frame": 1,
+        "bbox": [
+          593.0,
+          558.0,
+          848.0,
+          780.0
+        ],
+        "confidence": 0.5501158237457275,
+        "class": "car",
+        "frame_file": "frame_000001.jpg"
+      },
+      {
+        "frame": 2,
+        "bbox": [
+          628.0,
+          564.0,
+          843.0,
+          771.0
+        ],
+        "confidence": 0.5056903958320618,
+        "class": "truck",
+        "frame_file": "frame_000002.jpg"
+      },
+      {
+        "frame": 4,
+        "bbox": [
+          1374.0,
+          625.0,
+          1412.0,
+          731.0
+        ],
+        "confidence": 0.5875093936920166,
+        "class": "person",
+        "frame_file": "frame_000004.jpg"
+      },
+      {
+        "frame": 8,
+        "bbox": [
+          616.0,
+          550.0,
+          1918.0,
+          1073.0
+        ],
+        "confidence": 0.44349685311317444,
+        "class": "airplane",
+        "frame_file": "frame_000008.jpg"
+      }
+    ],
+    "2": [
+      {
+        "frame": 1,
+        "bbox": [
+          594.0,
+          557.0,
+          849.0,
+          781.0
+        ],
+        "confidence": 0.46059709787368774,
+        "class": "truck",
+        "frame_file": "frame_000001.jpg"
+      },
+      {
+        "frame": 2,
+        "bbox": [
+          628.0,
+          564.0,
+          843.0,
+          771.0
+        ],
+        "confidence": 0.5687979459762573,
+        "class": "car",
+        "frame_file": "frame_000002.jpg"
+      }
+    ],
+    "3": [
+      {
+        "frame": 1,
+        "bbox": [
+          837.0,
+          599.0,
+          916.0,
+          654.0
+        ],
+        "confidence": 0.43062373995780945,
+        "class": "car",
+        "frame_file": "frame_000001.jpg"
+      },
+      {
+        "frame": 2,
+        "bbox": [
+          847.0,
+          592.0,
+          915.0,
+          648.0
+        ],
+        "confidence": 0.4516580104827881,
+        "class": "car",
+        "frame_file": "frame_000002.jpg"
+      },
+      {
+        "frame": 3,
+        "bbox": [
+          1442.0,
+          607.0,
+          1599.0,
+          652.0
+        ],
+        "confidence": 0.4314992129802704,
+        "class": "car",
+        "frame_file": "frame_000003.jpg"
+      }
+    ],
+    "4": [
+      {
+        "frame": 4,
+        "bbox": [
+          1113.0,
+          603.0,
+          1143.0,
+          676.0
+        ],
+        "confidence": 0.6260502934455872,
+        "class": "person",
+        "frame_file": "frame_000004.jpg"
+      },
+      {
+        "frame": 4,
+        "bbox": [
+          1113.0,
+          603.0,
+          1143.0,
+          676.0
+        ],
+        "confidence": 0.6260502934455872,
+        "class": "person",
+        "frame_file": "frame_000004.jpg"
+      },
+      {
+        "frame": 5,
+        "bbox": [
+          1386.0,
+          594.0,
+          1440.0,
+          766.0
+        ],
+        "confidence": 0.6855667233467102,
+        "class": "person",
+        "frame_file": "frame_000005.jpg"
+      }
+    ],
+    "5": [
+      {
+        "frame": 4,
+        "bbox": [
+          860.0,
+          590.0,
+          933.0,
+          656.0
+        ],
+        "confidence": 0.5247987508773804,
+        "class": "car",
+        "frame_file": "frame_000004.jpg"
+      },
+      {
+        "frame": 4,
+        "bbox": [
+          860.0,
+          590.0,
+          933.0,
+          656.0
+        ],
+        "confidence": 0.5247987508773804,
+        "class": "car",
+        "frame_file": "frame_000004.jpg"
+      }
+    ],
+    "6": [
+      {
+        "frame": 4,
+        "bbox": [
+          661.0,
+          564.0,
+          867.0,
+          764.0
+        ],
+        "confidence": 0.5087383985519409,
+        "class": "truck",
+        "frame_file": "frame_000004.jpg"
+      },
+      {
+        "frame": 4,
+        "bbox": [
+          661.0,
+          564.0,
+          867.0,
+          764.0
+        ],
+        "confidence": 0.5087383985519409,
+        "class": "truck",
+        "frame_file": "frame_000004.jpg"
+      },
+      {
+        "frame": 5,
+        "bbox": [
+          650.0,
+          565.0,
+          878.0,
+          787.0
+        ],
+        "confidence": 0.5115490555763245,
+        "class": "car",
+        "frame_file": "frame_000005.jpg"
+      },
+      {
+        "frame": 6,
+        "bbox": [
+          661.0,
+          557.0,
+          908.0,
+          796.0
+        ],
+        "confidence": 0.46262291073799133,
+        "class": "truck",
+        "frame_file": "frame_000006.jpg"
+      },
+      {
+        "frame": 8,
+        "bbox": [
+          726.0,
+          569.0,
+          948.0,
+          782.0
+        ],
+        "confidence": 0.7096792459487915,
+        "class": "car",
+        "frame_file": "frame_000008.jpg"
+      }
+    ],
+    "7": [
+      {
+        "frame": 4,
+        "bbox": [
+          920.0,
+          564.0,
+          991.0,
+          644.0
+        ],
+        "confidence": 0.4805704951286316,
+        "class": "truck",
+        "frame_file": "frame_000004.jpg"
+      },
+      {
+        "frame": 4,
+        "bbox": [
+          920.0,
+          564.0,
+          991.0,
+          644.0
+        ],
+        "confidence": 0.4805704951286316,
+        "class": "truck",
+        "frame_file": "frame_000004.jpg"
+      },
+      {
+        "frame": 5,
+        "bbox": [
+          934.0,
+          566.0,
+          1018.0,
+          650.0
+        ],
+        "confidence": 0.681138813495636,
+        "class": "truck",
+        "frame_file": "frame_000005.jpg"
+      },
+      {
+        "frame": 6,
+        "bbox": [
+          957.0,
+          559.0,
+          1042.0,
+          652.0
+        ],
+        "confidence": 0.6169428825378418,
+        "class": "truck",
+        "frame_file": "frame_000006.jpg"
+      }
+    ],
+    "8": [
+      {
+        "frame": 4,
+        "bbox": [
+          661.0,
+          564.0,
+          867.0,
+          763.0
+        ],
+        "confidence": 0.44830194115638733,
+        "class": "car",
+        "frame_file": "frame_000004.jpg"
+      },
+      {
+        "frame": 4,
+        "bbox": [
+          661.0,
+          564.0,
+          867.0,
+          763.0
+        ],
+        "confidence": 0.44830194115638733,
+        "class": "car",
+        "frame_file": "frame_000004.jpg"
+      },
+      {
+        "frame": 5,
+        "bbox": [
+          651.0,
+          564.0,
+          876.0,
+          787.0
+        ],
+        "confidence": 0.5401126146316528,
+        "class": "truck",
+        "frame_file": "frame_000005.jpg"
+      },
+      {
+        "frame": 9,
+        "bbox": [
+          736.0,
+          572.0,
+          921.0,
+          749.0
+        ],
+        "confidence": 0.5968546867370605,
+        "class": "car",
+        "frame_file": "frame_000009.jpg"
+      }
+    ],
+    "9": [
+      {
+        "frame": 5,
+        "bbox": [
+          1813.0,
+          632.0,
+          1841.0,
+          710.0
+        ],
+        "confidence": 0.49667099118232727,
+        "class": "person",
+        "frame_file": "frame_000005.jpg"
+      },
+      {
+        "frame": 5,
+        "bbox": [
+          1813.0,
+          632.0,
+          1841.0,
+          710.0
+        ],
+        "confidence": 0.49667099118232727,
+        "class": "person",
+        "frame_file": "frame_000005.jpg"
+      }
+    ],
+    "10": [
+      {
+        "frame": 7,
+        "bbox": [
+          1453.0,
+          452.0,
+          1918.0,
+          699.0
+        ],
+        "confidence": 0.8899884819984436,
+        "class": "bus",
+        "frame_file": "frame_000007.jpg"
+      },
+      {
+        "frame": 7,
+        "bbox": [
+          1453.0,
+          452.0,
+          1918.0,
+          699.0
+        ],
+        "confidence": 0.8899884819984436,
+        "class": "bus",
+        "frame_file": "frame_000007.jpg"
+      }
+    ]
+  }
+}

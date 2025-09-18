@@ -1,0 +1,67 @@
+{
+  "fps": 30.0,
+  "total_frames": 300,
+  "saved_frames": 10,
+  "frames": [
+    {
+      "frame_index": 0,
+      "timestamp_sec": 0.0,
+      "filename": "frame_000000.jpg",
+      "sha256": "b751212e934c83776eb1a87d926f73cc8b84ab9313ebff947b9a6a476e082a08"
+    },
+    {
+      "frame_index": 30,
+      "timestamp_sec": 1.0,
+      "filename": "frame_000001.jpg",
+      "sha256": "74738b3a73bc1e9d69099150c50b39f02beffe5875a57cb19be0568a4428234a"
+    },
+    {
+      "frame_index": 60,
+      "timestamp_sec": 2.0,
+      "filename": "frame_000002.jpg",
+      "sha256": "71e5c64f1f154bccfcd8fad006ca7dc01268851422e538936a17e09931d36678"
+    },
+    {
+      "frame_index": 90,
+      "timestamp_sec": 3.0,
+      "filename": "frame_000003.jpg",
+      "sha256": "1a7800938c3da3d03e4f465713a8a54ca4011d581e9807bcfc8fe547c89f05e3"
+    },
+    {
+      "frame_index": 120,
+      "timestamp_sec": 4.0,
+      "filename": "frame_000004.jpg",
+      "sha256": "84ad25434ce3ad7c19307eb6369f4f1755a34f5c45c873e97789976df0779d32"
+    },
+    {
+      "frame_index": 150,
+      "timestamp_sec": 5.0,
+      "filename": "frame_000005.jpg",
+      "sha256": "3a5735d009391033f15580e837ca868bb1e9ce179f4f13e224b1c09c4c5c7bc3"
+    },
+    {
+      "frame_index": 180,
+      "timestamp_sec": 6.0,
+      "filename": "frame_000006.jpg",
+      "sha256": "990bd53ee1efbb25ad5de87742e584bd245bfb83435bb3e374e4ecd680f70976"
+    },
+    {
+      "frame_index": 210,
+      "timestamp_sec": 7.0,
+      "filename": "frame_000007.jpg",
+      "sha256": "640c7d0582dc369df13061b04bf3c7274b1891fb28edf7d5c0717fe799a1f958"
+    },
+    {
+      "frame_index": 240,
+      "timestamp_sec": 8.0,
+      "filename": "frame_000008.jpg",
+      "sha256": "04d1e4d88c0c19a90fb496ccbde436b78a7e6959e1d21e13489988a0a7e74121"
+    },
+    {
+      "frame_index": 270,
+      "timestamp_sec": 9.0,
+      "filename": "frame_000009.jpg",
+      "sha256": "8942df5198eba74789ee7fec91ab9a8bf118010c3d3f706545c505e1037879d5"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+track_id,class,crop_file,plate_text_raw,plate_norm,conf,bbox,plate_crop
+2,car,outputs\crops_new\car\track_2\frame_000002_track2.jpg,io} 01 0s71,IO010S71,0.0840339657627258,"[58, 88, 124, 112]",outputs\anpr_new\plates\track_2\frame_000002_track2.jpg
+6,car,outputs\crops_new\car\track_6\frame_000005_track6.jpg,707 01 8571,707018571,0.13405081778300001,"[66, 97, 137, 120]",outputs\anpr_new\plates\track_6\frame_000005_track6.jpg
+6,car,outputs\crops_new\car\track_6\frame_000008_track6.jpg,JJldc,JJLDC,0.22540283283857307,"[121, 178, 222, 213]",outputs\anpr_new\plates\track_6\frame_000008_track6.jpg
+6,car,outputs\crops_new\car\track_6\frame_000008_track6.jpg,wor8as7i,WOR8AS7I,0.04087941774085774,"[69, 96, 138, 118]",outputs\anpr_new\plates\track_6\frame_000008_track6.jpg
+8,car,outputs\crops_new\car\track_8\frame_000004_track8.jpg,Jo0lesm1,JO0LESM1,0.03697120197646971,"[58, 89, 122, 112]",outputs\anpr_new\plates\track_8\frame_000004_track8.jpg
+1,truck,outputs\crops_new\truck\track_1\frame_000002_track1.jpg,io} 01 0s71,IO010S71,0.0840339657627258,"[58, 88, 124, 112]",outputs\anpr_new\plates\track_1\frame_000002_track1.jpg
+6,truck,outputs\crops_new\truck\track_6\frame_000004_track6.jpg,Jo0lesm1,JO0LESM1,0.03697120197646971,"[58, 89, 122, 112]",outputs\anpr_new\plates\track_6\frame_000004_track6.jpg
+6,truck,outputs\crops_new\truck\track_6\frame_000006_track6.jpg,no7 81 8571,NO7818571,0.1302042361627364,"[69, 107, 146, 132]",outputs\anpr_new\plates\track_6\frame_000006_track6.jpg
+8,truck,outputs\crops_new\truck\track_8\frame_000005_track8.jpg,707 018571,707018571,0.12639168545933946,"[65, 98, 136, 121]",outputs\anpr_new\plates\track_8\frame_000005_track8.jpg

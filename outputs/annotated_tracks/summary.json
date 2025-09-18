@@ -1,0 +1,221 @@
+{
+  "tracks": {
+    "1": {
+      "class": "bus",
+      "samples": 7
+    },
+    "2": {
+      "class": "car",
+      "samples": 2
+    },
+    "3": {
+      "class": "car",
+      "samples": 13
+    },
+    "4": {
+      "class": "car",
+      "samples": 1
+    },
+    "5": {
+      "class": "car",
+      "samples": 2
+    },
+    "6": {
+      "class": "person",
+      "samples": 5
+    },
+    "7": {
+      "class": "traffic light",
+      "samples": 5
+    },
+    "8": {
+      "class": "traffic light",
+      "samples": 8
+    },
+    "9": {
+      "class": "person",
+      "samples": 6
+    },
+    "10": {
+      "class": "person",
+      "samples": 7
+    },
+    "11": {
+      "class": "person",
+      "samples": 2
+    },
+    "12": {
+      "class": "traffic light",
+      "samples": 3
+    },
+    "13": {
+      "class": "person",
+      "samples": 16
+    },
+    "14": {
+      "class": "car",
+      "samples": 6
+    },
+    "15": {
+      "class": "person",
+      "samples": 5
+    },
+    "16": {
+      "class": "person",
+      "samples": 4
+    },
+    "17": {
+      "class": "car",
+      "samples": 3
+    },
+    "18": {
+      "class": "person",
+      "samples": 4
+    },
+    "19": {
+      "class": "bus",
+      "samples": 17
+    },
+    "20": {
+      "class": "person",
+      "samples": 3
+    },
+    "21": {
+      "class": "bus",
+      "samples": 8
+    },
+    "22": {
+      "class": "bus",
+      "samples": 4
+    },
+    "23": {
+      "class": "person",
+      "samples": 2
+    },
+    "24": {
+      "class": "car",
+      "samples": 3
+    },
+    "25": {
+      "class": "person",
+      "samples": 4
+    },
+    "26": {
+      "class": "person",
+      "samples": 8
+    },
+    "27": {
+      "class": "person",
+      "samples": 5
+    },
+    "28": {
+      "class": "car",
+      "samples": 2
+    },
+    "29": {
+      "class": "person",
+      "samples": 3
+    },
+    "30": {
+      "class": "person",
+      "samples": 10
+    },
+    "31": {
+      "class": "person",
+      "samples": 3
+    },
+    "32": {
+      "class": "person",
+      "samples": 4
+    },
+    "33": {
+      "class": "person",
+      "samples": 6
+    },
+    "34": {
+      "class": "person",
+      "samples": 2
+    },
+    "35": {
+      "class": "person",
+      "samples": 7
+    },
+    "36": {
+      "class": "person",
+      "samples": 7
+    },
+    "37": {
+      "class": "person",
+      "samples": 11
+    },
+    "38": {
+      "class": "person",
+      "samples": 7
+    },
+    "39": {
+      "class": "person",
+      "samples": 5
+    },
+    "40": {
+      "class": "person",
+      "samples": 3
+    },
+    "41": {
+      "class": "person",
+      "samples": 7
+    },
+    "42": {
+      "class": "person",
+      "samples": 8
+    },
+    "43": {
+      "class": "person",
+      "samples": 6
+    },
+    "44": {
+      "class": "person",
+      "samples": 6
+    },
+    "45": {
+      "class": "person",
+      "samples": 3
+    },
+    "46": {
+      "class": "person",
+      "samples": 3
+    },
+    "47": {
+      "class": "person",
+      "samples": 4
+    },
+    "48": {
+      "class": "person",
+      "samples": 2
+    },
+    "49": {
+      "class": "person",
+      "samples": 3
+    },
+    "50": {
+      "class": "person",
+      "samples": 3
+    },
+    "51": {
+      "class": "person",
+      "samples": 3
+    },
+    "52": {
+      "class": "person",
+      "samples": 2
+    },
+    "53": {
+      "class": "person",
+      "samples": 3
+    },
+    "54": {
+      "class": "person",
+      "samples": 2
+    }
+  },
+  "frames_processed": 25
+}

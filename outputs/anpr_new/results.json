@@ -1,0 +1,137 @@
+[
+  {
+    "track_id": "2",
+    "class": "car",
+    "crop_file": "outputs\\crops_new\\car\\track_2\\frame_000002_track2.jpg",
+    "plate_text_raw": "io} 01 0s71",
+    "plate_norm": "IO010S71",
+    "conf": 0.0840339657627258,
+    "bbox": [
+      58,
+      88,
+      124,
+      112
+    ],
+    "plate_crop": "outputs\\anpr_new\\plates\\track_2\\frame_000002_track2.jpg"
+  },
+  {
+    "track_id": "6",
+    "class": "car",
+    "crop_file": "outputs\\crops_new\\car\\track_6\\frame_000005_track6.jpg",
+    "plate_text_raw": "707 01 8571",
+    "plate_norm": "707018571",
+    "conf": 0.13405081778300001,
+    "bbox": [
+      66,
+      97,
+      137,
+      120
+    ],
+    "plate_crop": "outputs\\anpr_new\\plates\\track_6\\frame_000005_track6.jpg"
+  },
+  {
+    "track_id": "6",
+    "class": "car",
+    "crop_file": "outputs\\crops_new\\car\\track_6\\frame_000008_track6.jpg",
+    "plate_text_raw": "JJldc",
+    "plate_norm": "JJLDC",
+    "conf": 0.22540283283857307,
+    "bbox": [
+      121,
+      178,
+      222,
+      213
+    ],
+    "plate_crop": "outputs\\anpr_new\\plates\\track_6\\frame_000008_track6.jpg"
+  },
+  {
+    "track_id": "6",
+    "class": "car",
+    "crop_file": "outputs\\crops_new\\car\\track_6\\frame_000008_track6.jpg",
+    "plate_text_raw": "wor8as7i",
+    "plate_norm": "WOR8AS7I",
+    "conf": 0.04087941774085774,
+    "bbox": [
+      69,
+      96,
+      138,
+      118
+    ],
+    "plate_crop": "outputs\\anpr_new\\plates\\track_6\\frame_000008_track6.jpg"
+  },
+  {
+    "track_id": "8",
+    "class": "car",
+    "crop_file": "outputs\\crops_new\\car\\track_8\\frame_000004_track8.jpg",
+    "plate_text_raw": "Jo0lesm1",
+    "plate_norm": "JO0LESM1",
+    "conf": 0.03697120197646971,
+    "bbox": [
+      58,
+      89,
+      122,
+      112
+    ],
+    "plate_crop": "outputs\\anpr_new\\plates\\track_8\\frame_000004_track8.jpg"
+  },
+  {
+    "track_id": "1",
+    "class": "truck",
+    "crop_file": "outputs\\crops_new\\truck\\track_1\\frame_000002_track1.jpg",
+    "plate_text_raw": "io} 01 0s71",
+    "plate_norm": "IO010S71",
+    "conf": 0.0840339657627258,
+    "bbox": [
+      58,
+      88,
+      124,
+      112
+    ],
+    "plate_crop": "outputs\\anpr_new\\plates\\track_1\\frame_000002_track1.jpg"
+  },
+  {
+    "track_id": "6",
+    "class": "truck",
+    "crop_file": "outputs\\crops_new\\truck\\track_6\\frame_000004_track6.jpg",
+    "plate_text_raw": "Jo0lesm1",
+    "plate_norm": "JO0LESM1",
+    "conf": 0.03697120197646971,
+    "bbox": [
+      58,
+      89,
+      122,
+      112
+    ],
+    "plate_crop": "outputs\\anpr_new\\plates\\track_6\\frame_000004_track6.jpg"
+  },
+  {
+    "track_id": "6",
+    "class": "truck",
+    "crop_file": "outputs\\crops_new\\truck\\track_6\\frame_000006_track6.jpg",
+    "plate_text_raw": "no7 81 8571",
+    "plate_norm": "NO7818571",
+    "conf": 0.1302042361627364,
+    "bbox": [
+      69,
+      107,
+      146,
+      132
+    ],
+    "plate_crop": "outputs\\anpr_new\\plates\\track_6\\frame_000006_track6.jpg"
+  },
+  {
+    "track_id": "8",
+    "class": "truck",
+    "crop_file": "outputs\\crops_new\\truck\\track_8\\frame_000005_track8.jpg",
+    "plate_text_raw": "707 018571",
+    "plate_norm": "707018571",
+    "conf": 0.12639168545933946,
+    "bbox": [
+      65,
+      98,
+      136,
+      121
+    ],
+    "plate_crop": "outputs\\anpr_new\\plates\\track_8\\frame_000005_track8.jpg"
+  }
+]

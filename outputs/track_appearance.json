@@ -1,0 +1,3449 @@
+{
+  "tracks": {
+    "tracks": {},
+    "1": [
+      {
+        "frame": 0,
+        "bbox": [
+          445.0,
+          197.0,
+          526.0,
+          322.0
+        ],
+        "confidence": 0.9125438928604126,
+        "class": "bus",
+        "frame_file": "frame_000000.jpg"
+      },
+      {
+        "frame": 1,
+        "bbox": [
+          455.0,
+          194.0,
+          539.0,
+          324.0
+        ],
+        "confidence": 0.915735125541687,
+        "class": "bus",
+        "frame_file": "frame_000001.jpg"
+      },
+      {
+        "frame": 2,
+        "bbox": [
+          460.0,
+          200.0,
+          552.0,
+          339.0
+        ],
+        "confidence": 0.9472538232803345,
+        "class": "bus",
+        "frame_file": "frame_000002.jpg"
+      },
+      {
+        "frame": 3,
+        "bbox": [
+          429.0,
+          186.0,
+          541.0,
+          343.0
+        ],
+        "confidence": 0.8808680772781372,
+        "class": "bus",
+        "frame_file": "frame_000003.jpg"
+      },
+      {
+        "frame": 4,
+        "bbox": [
+          292.0,
+          188.0,
+          500.0,
+          373.0
+        ],
+        "confidence": 0.9169274568557739,
+        "class": "bus",
+        "frame_file": "frame_000004.jpg"
+      },
+      {
+        "frame": 5,
+        "bbox": [
+          101.0,
+          173.0,
+          417.0,
+          396.0
+        ],
+        "confidence": 0.9081787467002869,
+        "class": "bus",
+        "frame_file": "frame_000005.jpg"
+      },
+      {
+        "frame": 6,
+        "bbox": [
+          0.0,
+          164.0,
+          251.0,
+          429.0
+        ],
+        "confidence": 0.7876289486885071,
+        "class": "bus",
+        "frame_file": "frame_000006.jpg"
+      }
+    ],
+    "2": [
+      {
+        "frame": 0,
+        "bbox": [
+          0.0,
+          383.0,
+          197.0,
+          537.0
+        ],
+        "confidence": 0.9047639966011047,
+        "class": "car",
+        "frame_file": "frame_000000.jpg"
+      },
+      {
+        "frame": 1,
+        "bbox": [
+          880.0,
+          321.0,
+          960.0,
+          397.0
+        ],
+        "confidence": 0.7212551236152649,
+        "class": "car",
+        "frame_file": "frame_000001.jpg"
+      }
+    ],
+    "3": [
+      {
+        "frame": 0,
+        "bbox": [
+          559.0,
+          283.0,
+          618.0,
+          333.0
+        ],
+        "confidence": 0.8184121251106262,
+        "class": "car",
+        "frame_file": "frame_000000.jpg"
+      },
+      {
+        "frame": 1,
+        "bbox": [
+          571.0,
+          279.0,
+          627.0,
+          327.0
+        ],
+        "confidence": 0.8580315709114075,
+        "class": "car",
+        "frame_file": "frame_000001.jpg"
+      },
+      {
+        "frame": 2,
+        "bbox": [
+          585.0,
+          283.0,
+          635.0,
+          326.0
+        ],
+        "confidence": 0.8485971689224243,
+        "class": "car",
+        "frame_file": "frame_000002.jpg"
+      },
+      {
+        "frame": 3,
+        "bbox": [
+          571.0,
+          272.0,
+          617.0,
+          307.0
+        ],
+        "confidence": 0.7897929549217224,
+        "class": "car",
+        "frame_file": "frame_000003.jpg"
+      },
+      {
+        "frame": 4,
+        "bbox": [
+          540.0,
+          272.0,
+          584.0,
+          308.0
+        ],
+        "confidence": 0.7022920846939087,
+        "class": "car",
+        "frame_file": "frame_000004.jpg"
+      },
+      {
+        "frame": 5,
+        "bbox": [
+          518.0,
+          269.0,
+          559.0,
+          302.0
+        ],
+        "confidence": 0.4827300012111664,
+        "class": "car",
+        "frame_file": "frame_000005.jpg"
+      },
+      {
+        "frame": 6,
+        "bbox": [
+          518.0,
+          267.0,
+          550.0,
+          299.0
+        ],
+        "confidence": 0.5707072615623474,
+        "class": "car",
+        "frame_file": "frame_000006.jpg"
+      },
+      {
+        "frame": 8,
+        "bbox": [
+          545.0,
+          258.0,
+          576.0,
+          285.0
+        ],
+        "confidence": 0.6367390155792236,
+        "class": "car",
+        "frame_file": "frame_000008.jpg"
+      },
+      {
+        "frame": 9,
+        "bbox": [
+          912.0,
+          221.0,
+          960.0,
+          359.0
+        ],
+        "confidence": 0.8280832171440125,
+        "class": "bus",
+        "frame_file": "frame_000009.jpg"
+      },
+      {
+        "frame": 14,
+        "bbox": [
+          0.0,
+          184.0,
+          85.0,
+          399.0
+        ],
+        "confidence": 0.8952101469039917,
+        "class": "bus",
+        "frame_file": "frame_000014.jpg"
+      },
+      {
+        "frame": 15,
+        "bbox": [
+          0.0,
+          172.0,
+          95.0,
+          412.0
+        ],
+        "confidence": 0.9039260149002075,
+        "class": "bus",
+        "frame_file": "frame_000015.jpg"
+      },
+      {
+        "frame": 18,
+        "bbox": [
+          0.0,
+          128.0,
+          182.0,
+          534.0
+        ],
+        "confidence": 0.9257405400276184,
+        "class": "bus",
+        "frame_file": "frame_000018.jpg"
+      },
+      {
+        "frame": 19,
+        "bbox": [
+          0.0,
+          136.0,
+          77.0,
+          509.0
+        ],
+        "confidence": 0.6929740309715271,
+        "class": "bus",
+        "frame_file": "frame_000019.jpg"
+      }
+    ],
+    "4": [
+      {
+        "frame": 0,
+        "bbox": [
+          873.0,
+          304.0,
+          960.0,
+          390.0
+        ],
+        "confidence": 0.7463971376419067,
+        "class": "car",
+        "frame_file": "frame_000000.jpg"
+      }
+    ],
+    "5": [
+      {
+        "frame": 0,
+        "bbox": [
+          716.0,
+          275.0,
+          770.0,
+          315.0
+        ],
+        "confidence": 0.6520866751670837,
+        "class": "car",
+        "frame_file": "frame_000000.jpg"
+      },
+      {
+        "frame": 1,
+        "bbox": [
+          702.0,
+          275.0,
+          731.0,
+          300.0
+        ],
+        "confidence": 0.6585681438446045,
+        "class": "car",
+        "frame_file": "frame_000001.jpg"
+      }
+    ],
+    "6": [
+      {
+        "frame": 0,
+        "bbox": [
+          671.0,
+          278.0,
+          699.0,
+          340.0
+        ],
+        "confidence": 0.5367796421051025,
+        "class": "person",
+        "frame_file": "frame_000000.jpg"
+      },
+      {
+        "frame": 1,
+        "bbox": [
+          738.0,
+          293.0,
+          779.0,
+          379.0
+        ],
+        "confidence": 0.6813238859176636,
+        "class": "person",
+        "frame_file": "frame_000001.jpg"
+      },
+      {
+        "frame": 2,
+        "bbox": [
+          852.0,
+          319.0,
+          908.0,
+          434.0
+        ],
+        "confidence": 0.8445714712142944,
+        "class": "person",
+        "frame_file": "frame_000002.jpg"
+      },
+      {
+        "frame": 4,
+        "bbox": [
+          320.0,
+          294.0,
+          346.0,
+          365.0
+        ],
+        "confidence": 0.5402140617370605,
+        "class": "person",
+        "frame_file": "frame_000004.jpg"
+      },
+      {
+        "frame": 5,
+        "bbox": [
+          227.0,
+          314.0,
+          257.0,
+          423.0
+        ],
+        "confidence": 0.41654446721076965,
+        "class": "person",
+        "frame_file": "frame_000005.jpg"
+      }
+    ],
+    "7": [
+      {
+        "frame": 1,
+        "bbox": [
+          817.0,
+          192.0,
+          868.0,
+          257.0
+        ],
+        "confidence": 0.7437084913253784,
+        "class": "traffic light",
+        "frame_file": "frame_000001.jpg"
+      },
+      {
+        "frame": 1,
+        "bbox": [
+          817.0,
+          192.0,
+          868.0,
+          257.0
+        ],
+        "confidence": 0.7437084913253784,
+        "class": "traffic light",
+        "frame_file": "frame_000001.jpg"
+      },
+      {
+        "frame": 4,
+        "bbox": [
+          198.0,
+          218.0,
+          238.0,
+          268.0
+        ],
+        "confidence": 0.562421441078186,
+        "class": "stop sign",
+        "frame_file": "frame_000004.jpg"
+      },
+      {
+        "frame": 6,
+        "bbox": [
+          14.0,
+          227.0,
+          62.0,
+          277.0
+        ],
+        "confidence": 0.6553850173950195,
+        "class": "stop sign",
+        "frame_file": "frame_000006.jpg"
+      },
+      {
+        "frame": 9,
+        "bbox": [
+          214.0,
+          190.0,
+          276.0,
+          259.0
+        ],
+        "confidence": 0.474824458360672,
+        "class": "stop sign",
+        "frame_file": "frame_000009.jpg"
+      }
+    ],
+    "8": [
+      {
+        "frame": 1,
+        "bbox": [
+          834.0,
+          193.0,
+          868.0,
+          258.0
+        ],
+        "confidence": 0.6935428977012634,
+        "class": "traffic light",
+        "frame_file": "frame_000001.jpg"
+      },
+      {
+        "frame": 1,
+        "bbox": [
+          834.0,
+          193.0,
+          868.0,
+          258.0
+        ],
+        "confidence": 0.6935428977012634,
+        "class": "traffic light",
+        "frame_file": "frame_000001.jpg"
+      },
+      {
+        "frame": 2,
+        "bbox": [
+          766.0,
+          223.0,
+          788.0,
+          268.0
+        ],
+        "confidence": 0.5148792266845703,
+        "class": "traffic light",
+        "frame_file": "frame_000002.jpg"
+      },
+      {
+        "frame": 3,
+        "bbox": [
+          861.0,
+          209.0,
+          897.0,
+          273.0
+        ],
+        "confidence": 0.7007405161857605,
+        "class": "traffic light",
+        "frame_file": "frame_000003.jpg"
+      },
+      {
+        "frame": 7,
+        "bbox": [
+          300.0,
+          206.0,
+          328.0,
+          260.0
+        ],
+        "confidence": 0.528949499130249,
+        "class": "traffic light",
+        "frame_file": "frame_000007.jpg"
+      },
+      {
+        "frame": 8,
+        "bbox": [
+          272.0,
+          200.0,
+          305.0,
+          267.0
+        ],
+        "confidence": 0.7735445499420166,
+        "class": "traffic light",
+        "frame_file": "frame_000008.jpg"
+      },
+      {
+        "frame": 9,
+        "bbox": [
+          368.0,
+          197.0,
+          407.0,
+          282.0
+        ],
+        "confidence": 0.8205857276916504,
+        "class": "traffic light",
+        "frame_file": "frame_000009.jpg"
+      },
+      {
+        "frame": 10,
+        "bbox": [
+          832.0,
+          175.0,
+          897.0,
+          299.0
+        ],
+        "confidence": 0.8566879630088806,
+        "class": "traffic light",
+        "frame_file": "frame_000010.jpg"
+      }
+    ],
+    "9": [
+      {
+        "frame": 1,
+        "bbox": [
+          175.0,
+          277.0,
+          200.0,
+          330.0
+        ],
+        "confidence": 0.5849570631980896,
+        "class": "person",
+        "frame_file": "frame_000001.jpg"
+      },
+      {
+        "frame": 1,
+        "bbox": [
+          175.0,
+          277.0,
+          200.0,
+          330.0
+        ],
+        "confidence": 0.5849570631980896,
+        "class": "person",
+        "frame_file": "frame_000001.jpg"
+      },
+      {
+        "frame": 6,
+        "bbox": [
+          559.0,
+          242.0,
+          584.0,
+          305.0
+        ],
+        "confidence": 0.4740038812160492,
+        "class": "person",
+        "frame_file": "frame_000006.jpg"
+      },
+      {
+        "frame": 7,
+        "bbox": [
+          252.0,
+          263.0,
+          277.0,
+          335.0
+        ],
+        "confidence": 0.49225395917892456,
+        "class": "person",
+        "frame_file": "frame_000007.jpg"
+      },
+      {
+        "frame": 8,
+        "bbox": [
+          220.0,
+          281.0,
+          253.0,
+          365.0
+        ],
+        "confidence": 0.7412922978401184,
+        "class": "person",
+        "frame_file": "frame_000008.jpg"
+      },
+      {
+        "frame": 9,
+        "bbox": [
+          279.0,
+          311.0,
+          316.0,
+          412.0
+        ],
+        "confidence": 0.780834436416626,
+        "class": "person",
+        "frame_file": "frame_000009.jpg"
+      }
+    ],
+    "10": [
+      {
+        "frame": 1,
+        "bbox": [
+          151.0,
+          264.0,
+          175.0,
+          328.0
+        ],
+        "confidence": 0.5395691394805908,
+        "class": "person",
+        "frame_file": "frame_000001.jpg"
+      },
+      {
+        "frame": 1,
+        "bbox": [
+          151.0,
+          264.0,
+          175.0,
+          328.0
+        ],
+        "confidence": 0.5395691394805908,
+        "class": "person",
+        "frame_file": "frame_000001.jpg"
+      },
+      {
+        "frame": 4,
+        "bbox": [
+          252.0,
+          302.0,
+          287.0,
+          431.0
+        ],
+        "confidence": 0.6434877514839172,
+        "class": "person",
+        "frame_file": "frame_000004.jpg"
+      },
+      {
+        "frame": 5,
+        "bbox": [
+          66.0,
+          354.0,
+          124.0,
+          540.0
+        ],
+        "confidence": 0.8151058554649353,
+        "class": "person",
+        "frame_file": "frame_000005.jpg"
+      },
+      {
+        "frame": 7,
+        "bbox": [
+          41.0,
+          280.0,
+          87.0,
+          366.0
+        ],
+        "confidence": 0.7725600004196167,
+        "class": "person",
+        "frame_file": "frame_000007.jpg"
+      },
+      {
+        "frame": 8,
+        "bbox": [
+          42.0,
+          299.0,
+          75.0,
+          405.0
+        ],
+        "confidence": 0.6327525973320007,
+        "class": "person",
+        "frame_file": "frame_000008.jpg"
+      },
+      {
+        "frame": 11,
+        "bbox": [
+          292.0,
+          302.0,
+          337.0,
+          434.0
+        ],
+        "confidence": 0.7420405149459839,
+        "class": "person",
+        "frame_file": "frame_000011.jpg"
+      }
+    ],
+    "11": [
+      {
+        "frame": 1,
+        "bbox": [
+          0.0,
+          270.0,
+          56.0,
+          434.0
+        ],
+        "confidence": 0.538673996925354,
+        "class": "person",
+        "frame_file": "frame_000001.jpg"
+      },
+      {
+        "frame": 1,
+        "bbox": [
+          0.0,
+          270.0,
+          56.0,
+          434.0
+        ],
+        "confidence": 0.538673996925354,
+        "class": "person",
+        "frame_file": "frame_000001.jpg"
+      }
+    ],
+    "12": [
+      {
+        "frame": 1,
+        "bbox": [
+          281.0,
+          204.0,
+          315.0,
+          270.0
+        ],
+        "confidence": 0.5228952169418335,
+        "class": "traffic light",
+        "frame_file": "frame_000001.jpg"
+      },
+      {
+        "frame": 1,
+        "bbox": [
+          281.0,
+          204.0,
+          315.0,
+          270.0
+        ],
+        "confidence": 0.5228952169418335,
+        "class": "traffic light",
+        "frame_file": "frame_000001.jpg"
+      },
+      {
+        "frame": 2,
+        "bbox": [
+          115.0,
+          190.0,
+          176.0,
+          313.0
+        ],
+        "confidence": 0.7699028849601746,
+        "class": "traffic light",
+        "frame_file": "frame_000002.jpg"
+      }
+    ],
+    "13": [
+      {
+        "frame": 1,
+        "bbox": [
+          346.0,
+          253.0,
+          362.0,
+          288.0
+        ],
+        "confidence": 0.4151376783847809,
+        "class": "person",
+        "frame_file": "frame_000001.jpg"
+      },
+      {
+        "frame": 1,
+        "bbox": [
+          346.0,
+          253.0,
+          362.0,
+          288.0
+        ],
+        "confidence": 0.4151376783847809,
+        "class": "person",
+        "frame_file": "frame_000001.jpg"
+      },
+      {
+        "frame": 3,
+        "bbox": [
+          244.0,
+          263.0,
+          263.0,
+          310.0
+        ],
+        "confidence": 0.4900936782360077,
+        "class": "person",
+        "frame_file": "frame_000003.jpg"
+      },
+      {
+        "frame": 4,
+        "bbox": [
+          151.0,
+          283.0,
+          169.0,
+          342.0
+        ],
+        "confidence": 0.5870167016983032,
+        "class": "person",
+        "frame_file": "frame_000004.jpg"
+      },
+      {
+        "frame": 7,
+        "bbox": [
+          543.0,
+          248.0,
+          567.0,
+          305.0
+        ],
+        "confidence": 0.6826269626617432,
+        "class": "person",
+        "frame_file": "frame_000007.jpg"
+      },
+      {
+        "frame": 10,
+        "bbox": [
+          682.0,
+          311.0,
+          722.0,
+          416.0
+        ],
+        "confidence": 0.7389423251152039,
+        "class": "person",
+        "frame_file": "frame_000010.jpg"
+      },
+      {
+        "frame": 12,
+        "bbox": [
+          195.0,
+          261.0,
+          228.0,
+          343.0
+        ],
+        "confidence": 0.5815544128417969,
+        "class": "person",
+        "frame_file": "frame_000012.jpg"
+      },
+      {
+        "frame": 13,
+        "bbox": [
+          583.0,
+          252.0,
+          616.0,
+          360.0
+        ],
+        "confidence": 0.5934574604034424,
+        "class": "person",
+        "frame_file": "frame_000013.jpg"
+      },
+      {
+        "frame": 14,
+        "bbox": [
+          668.0,
+          252.0,
+          693.0,
+          330.0
+        ],
+        "confidence": 0.527135968208313,
+        "class": "person",
+        "frame_file": "frame_000014.jpg"
+      },
+      {
+        "frame": 15,
+        "bbox": [
+          749.0,
+          258.0,
+          780.0,
+          354.0
+        ],
+        "confidence": 0.5994850993156433,
+        "class": "person",
+        "frame_file": "frame_000015.jpg"
+      },
+      {
+        "frame": 17,
+        "bbox": [
+          822.0,
+          263.0,
+          849.0,
+          347.0
+        ],
+        "confidence": 0.5129477977752686,
+        "class": "person",
+        "frame_file": "frame_000017.jpg"
+      },
+      {
+        "frame": 19,
+        "bbox": [
+          630.0,
+          265.0,
+          650.0,
+          320.0
+        ],
+        "confidence": 0.5419583916664124,
+        "class": "person",
+        "frame_file": "frame_000019.jpg"
+      },
+      {
+        "frame": 20,
+        "bbox": [
+          694.0,
+          270.0,
+          716.0,
+          323.0
+        ],
+        "confidence": 0.537983775138855,
+        "class": "person",
+        "frame_file": "frame_000020.jpg"
+      },
+      {
+        "frame": 21,
+        "bbox": [
+          790.0,
+          278.0,
+          816.0,
+          342.0
+        ],
+        "confidence": 0.7065463662147522,
+        "class": "person",
+        "frame_file": "frame_000021.jpg"
+      },
+      {
+        "frame": 22,
+        "bbox": [
+          853.0,
+          284.0,
+          886.0,
+          361.0
+        ],
+        "confidence": 0.8381785154342651,
+        "class": "person",
+        "frame_file": "frame_000022.jpg"
+      },
+      {
+        "frame": 23,
+        "bbox": [
+          931.0,
+          291.0,
+          960.0,
+          375.0
+        ],
+        "confidence": 0.650390625,
+        "class": "person",
+        "frame_file": "frame_000023.jpg"
+      }
+    ],
+    "14": [
+      {
+        "frame": 1,
+        "bbox": [
+          542.0,
+          254.0,
+          576.0,
+          282.0
+        ],
+        "confidence": 0.4146849811077118,
+        "class": "car",
+        "frame_file": "frame_000001.jpg"
+      },
+      {
+        "frame": 1,
+        "bbox": [
+          542.0,
+          254.0,
+          576.0,
+          282.0
+        ],
+        "confidence": 0.4146849811077118,
+        "class": "car",
+        "frame_file": "frame_000001.jpg"
+      },
+      {
+        "frame": 2,
+        "bbox": [
+          782.0,
+          296.0,
+          861.0,
+          345.0
+        ],
+        "confidence": 0.8412822484970093,
+        "class": "car",
+        "frame_file": "frame_000002.jpg"
+      },
+      {
+        "frame": 4,
+        "bbox": [
+          795.0,
+          300.0,
+          917.0,
+          368.0
+        ],
+        "confidence": 0.8035059571266174,
+        "class": "car",
+        "frame_file": "frame_000004.jpg"
+      },
+      {
+        "frame": 8,
+        "bbox": [
+          699.0,
+          216.0,
+          842.0,
+          328.0
+        ],
+        "confidence": 0.689723014831543,
+        "class": "bus",
+        "frame_file": "frame_000008.jpg"
+      },
+      {
+        "frame": 13,
+        "bbox": [
+          281.0,
+          160.0,
+          959.0,
+          366.0
+        ],
+        "confidence": 0.41046613454818726,
+        "class": "train",
+        "frame_file": "frame_000013.jpg"
+      }
+    ],
+    "15": [
+      {
+        "frame": 3,
+        "bbox": [
+          271.0,
+          256.0,
+          287.0,
+          301.0
+        ],
+        "confidence": 0.4896077811717987,
+        "class": "person",
+        "frame_file": "frame_000003.jpg"
+      },
+      {
+        "frame": 3,
+        "bbox": [
+          271.0,
+          256.0,
+          287.0,
+          301.0
+        ],
+        "confidence": 0.4896077811717987,
+        "class": "person",
+        "frame_file": "frame_000003.jpg"
+      },
+      {
+        "frame": 7,
+        "bbox": [
+          800.0,
+          273.0,
+          816.0,
+          317.0
+        ],
+        "confidence": 0.5556209087371826,
+        "class": "person",
+        "frame_file": "frame_000007.jpg"
+      },
+      {
+        "frame": 8,
+        "bbox": [
+          849.0,
+          274.0,
+          866.0,
+          321.0
+        ],
+        "confidence": 0.4634403586387634,
+        "class": "person",
+        "frame_file": "frame_000008.jpg"
+      },
+      {
+        "frame": 9,
+        "bbox": [
+          623.0,
+          281.0,
+          645.0,
+          337.0
+        ],
+        "confidence": 0.5808263421058655,
+        "class": "person",
+        "frame_file": "frame_000009.jpg"
+      }
+    ],
+    "16": [
+      {
+        "frame": 4,
+        "bbox": [
+          131.0,
+          280.0,
+          154.0,
+          341.0
+        ],
+        "confidence": 0.5320062637329102,
+        "class": "person",
+        "frame_file": "frame_000004.jpg"
+      },
+      {
+        "frame": 4,
+        "bbox": [
+          131.0,
+          280.0,
+          154.0,
+          341.0
+        ],
+        "confidence": 0.5320062637329102,
+        "class": "person",
+        "frame_file": "frame_000004.jpg"
+      },
+      {
+        "frame": 10,
+        "bbox": [
+          648.0,
+          357.0,
+          714.0,
+          539.0
+        ],
+        "confidence": 0.8100295662879944,
+        "class": "person",
+        "frame_file": "frame_000010.jpg"
+      },
+      {
+        "frame": 14,
+        "bbox": [
+          876.0,
+          273.0,
+          959.0,
+          387.0
+        ],
+        "confidence": 0.4520789086818695,
+        "class": "person",
+        "frame_file": "frame_000014.jpg"
+      }
+    ],
+    "17": [
+      {
+        "frame": 4,
+        "bbox": [
+          532.0,
+          250.0,
+          566.0,
+          277.0
+        ],
+        "confidence": 0.4738159477710724,
+        "class": "car",
+        "frame_file": "frame_000004.jpg"
+      },
+      {
+        "frame": 4,
+        "bbox": [
+          532.0,
+          250.0,
+          566.0,
+          277.0
+        ],
+        "confidence": 0.4738159477710724,
+        "class": "car",
+        "frame_file": "frame_000004.jpg"
+      },
+      {
+        "frame": 7,
+        "bbox": [
+          859.0,
+          275.0,
+          878.0,
+          320.0
+        ],
+        "confidence": 0.5789853930473328,
+        "class": "person",
+        "frame_file": "frame_000007.jpg"
+      }
+    ],
+    "18": [
+      {
+        "frame": 4,
+        "bbox": [
+          913.0,
+          274.0,
+          931.0,
+          328.0
+        ],
+        "confidence": 0.4679504632949829,
+        "class": "person",
+        "frame_file": "frame_000004.jpg"
+      },
+      {
+        "frame": 4,
+        "bbox": [
+          913.0,
+          274.0,
+          931.0,
+          328.0
+        ],
+        "confidence": 0.4679504632949829,
+        "class": "person",
+        "frame_file": "frame_000004.jpg"
+      },
+      {
+        "frame": 7,
+        "bbox": [
+          829.0,
+          268.0,
+          846.0,
+          316.0
+        ],
+        "confidence": 0.5326191782951355,
+        "class": "person",
+        "frame_file": "frame_000007.jpg"
+      },
+      {
+        "frame": 8,
+        "bbox": [
+          5.0,
+          222.0,
+          30.0,
+          269.0
+        ],
+        "confidence": 0.4430255889892578,
+        "class": "traffic light",
+        "frame_file": "frame_000008.jpg"
+      }
+    ],
+    "19": [
+      {
+        "frame": 5,
+        "bbox": [
+          456.0,
+          220.0,
+          506.0,
+          264.0
+        ],
+        "confidence": 0.8177369236946106,
+        "class": "bus",
+        "frame_file": "frame_000005.jpg"
+      },
+      {
+        "frame": 5,
+        "bbox": [
+          456.0,
+          220.0,
+          506.0,
+          264.0
+        ],
+        "confidence": 0.8177369236946106,
+        "class": "bus",
+        "frame_file": "frame_000005.jpg"
+      },
+      {
+        "frame": 6,
+        "bbox": [
+          447.0,
+          222.0,
+          498.0,
+          266.0
+        ],
+        "confidence": 0.8312116861343384,
+        "class": "bus",
+        "frame_file": "frame_000006.jpg"
+      },
+      {
+        "frame": 7,
+        "bbox": [
+          449.0,
+          215.0,
+          506.0,
+          266.0
+        ],
+        "confidence": 0.8482913970947266,
+        "class": "bus",
+        "frame_file": "frame_000007.jpg"
+      },
+      {
+        "frame": 8,
+        "bbox": [
+          464.0,
+          215.0,
+          528.0,
+          265.0
+        ],
+        "confidence": 0.7549587488174438,
+        "class": "bus",
+        "frame_file": "frame_000008.jpg"
+      },
+      {
+        "frame": 9,
+        "bbox": [
+          572.0,
+          217.0,
+          634.0,
+          275.0
+        ],
+        "confidence": 0.7167635560035706,
+        "class": "bus",
+        "frame_file": "frame_000009.jpg"
+      },
+      {
+        "frame": 14,
+        "bbox": [
+          253.0,
+          215.0,
+          297.0,
+          277.0
+        ],
+        "confidence": 0.7940447330474854,
+        "class": "bus",
+        "frame_file": "frame_000014.jpg"
+      },
+      {
+        "frame": 15,
+        "bbox": [
+          323.0,
+          214.0,
+          368.0,
+          278.0
+        ],
+        "confidence": 0.8393356204032898,
+        "class": "bus",
+        "frame_file": "frame_000015.jpg"
+      },
+      {
+        "frame": 16,
+        "bbox": [
+          356.0,
+          209.0,
+          404.0,
+          280.0
+        ],
+        "confidence": 0.8078205585479736,
+        "class": "bus",
+        "frame_file": "frame_000016.jpg"
+      },
+      {
+        "frame": 17,
+        "bbox": [
+          362.0,
+          208.0,
+          419.0,
+          288.0
+        ],
+        "confidence": 0.8274726271629333,
+        "class": "bus",
+        "frame_file": "frame_000017.jpg"
+      },
+      {
+        "frame": 18,
+        "bbox": [
+          359.0,
+          204.0,
+          421.0,
+          295.0
+        ],
+        "confidence": 0.884172797203064,
+        "class": "bus",
+        "frame_file": "frame_000018.jpg"
+      },
+      {
+        "frame": 19,
+        "bbox": [
+          348.0,
+          200.0,
+          418.0,
+          305.0
+        ],
+        "confidence": 0.8589317202568054,
+        "class": "bus",
+        "frame_file": "frame_000019.jpg"
+      },
+      {
+        "frame": 20,
+        "bbox": [
+          328.0,
+          192.0,
+          407.0,
+          317.0
+        ],
+        "confidence": 0.889370858669281,
+        "class": "bus",
+        "frame_file": "frame_000020.jpg"
+      },
+      {
+        "frame": 21,
+        "bbox": [
+          303.0,
+          191.0,
+          406.0,
+          337.0
+        ],
+        "confidence": 0.8828880190849304,
+        "class": "bus",
+        "frame_file": "frame_000021.jpg"
+      },
+      {
+        "frame": 22,
+        "bbox": [
+          254.0,
+          183.0,
+          402.0,
+          360.0
+        ],
+        "confidence": 0.859460711479187,
+        "class": "bus",
+        "frame_file": "frame_000022.jpg"
+      },
+      {
+        "frame": 23,
+        "bbox": [
+          191.0,
+          170.0,
+          384.0,
+          389.0
+        ],
+        "confidence": 0.8541221022605896,
+        "class": "bus",
+        "frame_file": "frame_000023.jpg"
+      },
+      {
+        "frame": 24,
+        "bbox": [
+          110.0,
+          163.0,
+          337.0,
+          425.0
+        ],
+        "confidence": 0.9223040342330933,
+        "class": "bus",
+        "frame_file": "frame_000024.jpg"
+      }
+    ],
+    "20": [
+      {
+        "frame": 7,
+        "bbox": [
+          781.0,
+          273.0,
+          793.0,
+          313.0
+        ],
+        "confidence": 0.4364217519760132,
+        "class": "person",
+        "frame_file": "frame_000007.jpg"
+      },
+      {
+        "frame": 7,
+        "bbox": [
+          781.0,
+          273.0,
+          793.0,
+          313.0
+        ],
+        "confidence": 0.4364217519760132,
+        "class": "person",
+        "frame_file": "frame_000007.jpg"
+      },
+      {
+        "frame": 8,
+        "bbox": [
+          338.0,
+          265.0,
+          355.0,
+          315.0
+        ],
+        "confidence": 0.6213594675064087,
+        "class": "person",
+        "frame_file": "frame_000008.jpg"
+      }
+    ],
+    "21": [
+      {
+        "frame": 8,
+        "bbox": [
+          464.0,
+          215.0,
+          501.0,
+          267.0
+        ],
+        "confidence": 0.6855646967887878,
+        "class": "bus",
+        "frame_file": "frame_000008.jpg"
+      },
+      {
+        "frame": 8,
+        "bbox": [
+          464.0,
+          215.0,
+          501.0,
+          267.0
+        ],
+        "confidence": 0.6855646967887878,
+        "class": "bus",
+        "frame_file": "frame_000008.jpg"
+      },
+      {
+        "frame": 9,
+        "bbox": [
+          572.0,
+          216.0,
+          610.0,
+          274.0
+        ],
+        "confidence": 0.6133556962013245,
+        "class": "bus",
+        "frame_file": "frame_000009.jpg"
+      },
+      {
+        "frame": 13,
+        "bbox": [
+          0.0,
+          191.0,
+          37.0,
+          392.0
+        ],
+        "confidence": 0.8083838224411011,
+        "class": "bus",
+        "frame_file": "frame_000013.jpg"
+      },
+      {
+        "frame": 14,
+        "bbox": [
+          94.0,
+          182.0,
+          233.0,
+          391.0
+        ],
+        "confidence": 0.9012927412986755,
+        "class": "bus",
+        "frame_file": "frame_000014.jpg"
+      },
+      {
+        "frame": 15,
+        "bbox": [
+          120.0,
+          175.0,
+          267.0,
+          400.0
+        ],
+        "confidence": 0.928626298904419,
+        "class": "bus",
+        "frame_file": "frame_000015.jpg"
+      },
+      {
+        "frame": 16,
+        "bbox": [
+          74.0,
+          162.0,
+          253.0,
+          418.0
+        ],
+        "confidence": 0.9337698221206665,
+        "class": "bus",
+        "frame_file": "frame_000016.jpg"
+      },
+      {
+        "frame": 17,
+        "bbox": [
+          0.0,
+          146.0,
+          228.0,
+          469.0
+        ],
+        "confidence": 0.9428256154060364,
+        "class": "bus",
+        "frame_file": "frame_000017.jpg"
+      }
+    ],
+    "22": [
+      {
+        "frame": 8,
+        "bbox": [
+          498.0,
+          217.0,
+          527.0,
+          260.0
+        ],
+        "confidence": 0.6459075212478638,
+        "class": "bus",
+        "frame_file": "frame_000008.jpg"
+      },
+      {
+        "frame": 8,
+        "bbox": [
+          498.0,
+          217.0,
+          527.0,
+          260.0
+        ],
+        "confidence": 0.6459075212478638,
+        "class": "bus",
+        "frame_file": "frame_000008.jpg"
+      },
+      {
+        "frame": 9,
+        "bbox": [
+          607.0,
+          220.0,
+          637.0,
+          266.0
+        ],
+        "confidence": 0.5202327370643616,
+        "class": "bus",
+        "frame_file": "frame_000009.jpg"
+      },
+      {
+        "frame": 13,
+        "bbox": [
+          39.0,
+          222.0,
+          81.0,
+          283.0
+        ],
+        "confidence": 0.825602114200592,
+        "class": "bus",
+        "frame_file": "frame_000013.jpg"
+      }
+    ],
+    "23": [
+      {
+        "frame": 8,
+        "bbox": [
+          260.0,
+          274.0,
+          281.0,
+          334.0
+        ],
+        "confidence": 0.6068915724754333,
+        "class": "person",
+        "frame_file": "frame_000008.jpg"
+      },
+      {
+        "frame": 8,
+        "bbox": [
+          260.0,
+          274.0,
+          281.0,
+          334.0
+        ],
+        "confidence": 0.6068915724754333,
+        "class": "person",
+        "frame_file": "frame_000008.jpg"
+      }
+    ],
+    "24": [
+      {
+        "frame": 8,
+        "bbox": [
+          652.0,
+          264.0,
+          682.0,
+          284.0
+        ],
+        "confidence": 0.5416614413261414,
+        "class": "car",
+        "frame_file": "frame_000008.jpg"
+      },
+      {
+        "frame": 8,
+        "bbox": [
+          652.0,
+          264.0,
+          682.0,
+          284.0
+        ],
+        "confidence": 0.5416614413261414,
+        "class": "car",
+        "frame_file": "frame_000008.jpg"
+      },
+      {
+        "frame": 9,
+        "bbox": [
+          792.0,
+          273.0,
+          842.0,
+          299.0
+        ],
+        "confidence": 0.5603917837142944,
+        "class": "car",
+        "frame_file": "frame_000009.jpg"
+      }
+    ],
+    "25": [
+      {
+        "frame": 8,
+        "bbox": [
+          528.0,
+          270.0,
+          553.0,
+          323.0
+        ],
+        "confidence": 0.5168778300285339,
+        "class": "person",
+        "frame_file": "frame_000008.jpg"
+      },
+      {
+        "frame": 8,
+        "bbox": [
+          528.0,
+          270.0,
+          553.0,
+          323.0
+        ],
+        "confidence": 0.5168778300285339,
+        "class": "person",
+        "frame_file": "frame_000008.jpg"
+      },
+      {
+        "frame": 9,
+        "bbox": [
+          432.0,
+          278.0,
+          455.0,
+          337.0
+        ],
+        "confidence": 0.625939667224884,
+        "class": "person",
+        "frame_file": "frame_000009.jpg"
+      },
+      {
+        "frame": 12,
+        "bbox": [
+          546.0,
+          274.0,
+          573.0,
+          317.0
+        ],
+        "confidence": 0.6791296601295471,
+        "class": "person",
+        "frame_file": "frame_000012.jpg"
+      }
+    ],
+    "26": [
+      {
+        "frame": 8,
+        "bbox": [
+          872.0,
+          261.0,
+          890.0,
+          321.0
+        ],
+        "confidence": 0.5164380669593811,
+        "class": "person",
+        "frame_file": "frame_000008.jpg"
+      },
+      {
+        "frame": 8,
+        "bbox": [
+          872.0,
+          261.0,
+          890.0,
+          321.0
+        ],
+        "confidence": 0.5164380669593811,
+        "class": "person",
+        "frame_file": "frame_000008.jpg"
+      },
+      {
+        "frame": 14,
+        "bbox": [
+          631.0,
+          248.0,
+          653.0,
+          322.0
+        ],
+        "confidence": 0.4666469097137451,
+        "class": "person",
+        "frame_file": "frame_000014.jpg"
+      },
+      {
+        "frame": 15,
+        "bbox": [
+          721.0,
+          254.0,
+          749.0,
+          338.0
+        ],
+        "confidence": 0.5221800804138184,
+        "class": "person",
+        "frame_file": "frame_000015.jpg"
+      },
+      {
+        "frame": 16,
+        "bbox": [
+          900.0,
+          270.0,
+          941.0,
+          391.0
+        ],
+        "confidence": 0.652891993522644,
+        "class": "person",
+        "frame_file": "frame_000016.jpg"
+      },
+      {
+        "frame": 18,
+        "bbox": [
+          823.0,
+          264.0,
+          850.0,
+          343.0
+        ],
+        "confidence": 0.5156849026679993,
+        "class": "person",
+        "frame_file": "frame_000018.jpg"
+      },
+      {
+        "frame": 23,
+        "bbox": [
+          231.0,
+          328.0,
+          267.0,
+          437.0
+        ],
+        "confidence": 0.7624288201332092,
+        "class": "person",
+        "frame_file": "frame_000023.jpg"
+      },
+      {
+        "frame": 24,
+        "bbox": [
+          0.0,
+          368.0,
+          52.0,
+          538.0
+        ],
+        "confidence": 0.503017783164978,
+        "class": "person",
+        "frame_file": "frame_000024.jpg"
+      }
+    ],
+    "27": [
+      {
+        "frame": 8,
+        "bbox": [
+          905.0,
+          277.0,
+          923.0,
+          325.0
+        ],
+        "confidence": 0.4283313751220703,
+        "class": "person",
+        "frame_file": "frame_000008.jpg"
+      },
+      {
+        "frame": 8,
+        "bbox": [
+          905.0,
+          277.0,
+          923.0,
+          325.0
+        ],
+        "confidence": 0.4283313751220703,
+        "class": "person",
+        "frame_file": "frame_000008.jpg"
+      },
+      {
+        "frame": 12,
+        "bbox": [
+          290.0,
+          266.0,
+          324.0,
+          374.0
+        ],
+        "confidence": 0.6855545043945312,
+        "class": "person",
+        "frame_file": "frame_000012.jpg"
+      },
+      {
+        "frame": 13,
+        "bbox": [
+          777.0,
+          260.0,
+          839.0,
+          423.0
+        ],
+        "confidence": 0.6527615785598755,
+        "class": "person",
+        "frame_file": "frame_000013.jpg"
+      },
+      {
+        "frame": 15,
+        "bbox": [
+          896.0,
+          268.0,
+          934.0,
+          381.0
+        ],
+        "confidence": 0.5213831067085266,
+        "class": "person",
+        "frame_file": "frame_000015.jpg"
+      }
+    ],
+    "28": [
+      {
+        "frame": 9,
+        "bbox": [
+          661.0,
+          255.0,
+          696.0,
+          285.0
+        ],
+        "confidence": 0.681129515171051,
+        "class": "car",
+        "frame_file": "frame_000009.jpg"
+      },
+      {
+        "frame": 9,
+        "bbox": [
+          661.0,
+          255.0,
+          696.0,
+          285.0
+        ],
+        "confidence": 0.681129515171051,
+        "class": "car",
+        "frame_file": "frame_000009.jpg"
+      }
+    ],
+    "29": [
+      {
+        "frame": 9,
+        "bbox": [
+          599.0,
+          273.0,
+          616.0,
+          329.0
+        ],
+        "confidence": 0.555241584777832,
+        "class": "person",
+        "frame_file": "frame_000009.jpg"
+      },
+      {
+        "frame": 9,
+        "bbox": [
+          599.0,
+          273.0,
+          616.0,
+          329.0
+        ],
+        "confidence": 0.555241584777832,
+        "class": "person",
+        "frame_file": "frame_000009.jpg"
+      },
+      {
+        "frame": 10,
+        "bbox": [
+          896.0,
+          277.0,
+          935.0,
+          348.0
+        ],
+        "confidence": 0.5489084720611572,
+        "class": "person",
+        "frame_file": "frame_000010.jpg"
+      }
+    ],
+    "30": [
+      {
+        "frame": 12,
+        "bbox": [
+          368.0,
+          264.0,
+          400.0,
+          376.0
+        ],
+        "confidence": 0.657848596572876,
+        "class": "person",
+        "frame_file": "frame_000012.jpg"
+      },
+      {
+        "frame": 12,
+        "bbox": [
+          368.0,
+          264.0,
+          400.0,
+          376.0
+        ],
+        "confidence": 0.657848596572876,
+        "class": "person",
+        "frame_file": "frame_000012.jpg"
+      },
+      {
+        "frame": 13,
+        "bbox": [
+          917.0,
+          264.0,
+          960.0,
+          439.0
+        ],
+        "confidence": 0.7664681673049927,
+        "class": "person",
+        "frame_file": "frame_000013.jpg"
+      },
+      {
+        "frame": 16,
+        "bbox": [
+          845.0,
+          291.0,
+          869.0,
+          370.0
+        ],
+        "confidence": 0.40079817175865173,
+        "class": "person",
+        "frame_file": "frame_000016.jpg"
+      },
+      {
+        "frame": 18,
+        "bbox": [
+          849.0,
+          269.0,
+          870.0,
+          344.0
+        ],
+        "confidence": 0.4464346170425415,
+        "class": "person",
+        "frame_file": "frame_000018.jpg"
+      },
+      {
+        "frame": 20,
+        "bbox": [
+          841.0,
+          286.0,
+          863.0,
+          331.0
+        ],
+        "confidence": 0.5836970210075378,
+        "class": "person",
+        "frame_file": "frame_000020.jpg"
+      },
+      {
+        "frame": 21,
+        "bbox": [
+          817.0,
+          280.0,
+          839.0,
+          338.0
+        ],
+        "confidence": 0.6895257830619812,
+        "class": "person",
+        "frame_file": "frame_000021.jpg"
+      },
+      {
+        "frame": 22,
+        "bbox": [
+          886.0,
+          292.0,
+          913.0,
+          357.0
+        ],
+        "confidence": 0.8374913334846497,
+        "class": "person",
+        "frame_file": "frame_000022.jpg"
+      },
+      {
+        "frame": 23,
+        "bbox": [
+          626.0,
+          267.0,
+          648.0,
+          333.0
+        ],
+        "confidence": 0.6618022918701172,
+        "class": "person",
+        "frame_file": "frame_000023.jpg"
+      },
+      {
+        "frame": 24,
+        "bbox": [
+          639.0,
+          279.0,
+          660.0,
+          346.0
+        ],
+        "confidence": 0.5441022515296936,
+        "class": "person",
+        "frame_file": "frame_000024.jpg"
+      }
+    ],
+    "31": [
+      {
+        "frame": 12,
+        "bbox": [
+          313.0,
+          263.0,
+          359.0,
+          377.0
+        ],
+        "confidence": 0.6205336451530457,
+        "class": "person",
+        "frame_file": "frame_000012.jpg"
+      },
+      {
+        "frame": 12,
+        "bbox": [
+          313.0,
+          263.0,
+          359.0,
+          377.0
+        ],
+        "confidence": 0.6205336451530457,
+        "class": "person",
+        "frame_file": "frame_000012.jpg"
+      },
+      {
+        "frame": 13,
+        "bbox": [
+          830.0,
+          261.0,
+          906.0,
+          440.0
+        ],
+        "confidence": 0.7735700011253357,
+        "class": "person",
+        "frame_file": "frame_000013.jpg"
+      }
+    ],
+    "32": [
+      {
+        "frame": 12,
+        "bbox": [
+          88.0,
+          263.0,
+          110.0,
+          322.0
+        ],
+        "confidence": 0.6138567924499512,
+        "class": "person",
+        "frame_file": "frame_000012.jpg"
+      },
+      {
+        "frame": 12,
+        "bbox": [
+          88.0,
+          263.0,
+          110.0,
+          322.0
+        ],
+        "confidence": 0.6138567924499512,
+        "class": "person",
+        "frame_file": "frame_000012.jpg"
+      },
+      {
+        "frame": 13,
+        "bbox": [
+          447.0,
+          253.0,
+          477.0,
+          324.0
+        ],
+        "confidence": 0.5721383094787598,
+        "class": "person",
+        "frame_file": "frame_000013.jpg"
+      },
+      {
+        "frame": 14,
+        "bbox": [
+          763.0,
+          270.0,
+          803.0,
+          364.0
+        ],
+        "confidence": 0.7820016741752625,
+        "class": "person",
+        "frame_file": "frame_000014.jpg"
+      }
+    ],
+    "33": [
+      {
+        "frame": 12,
+        "bbox": [
+          227.0,
+          266.0,
+          254.0,
+          343.0
+        ],
+        "confidence": 0.4723425805568695,
+        "class": "person",
+        "frame_file": "frame_000012.jpg"
+      },
+      {
+        "frame": 12,
+        "bbox": [
+          227.0,
+          266.0,
+          254.0,
+          343.0
+        ],
+        "confidence": 0.4723425805568695,
+        "class": "person",
+        "frame_file": "frame_000012.jpg"
+      },
+      {
+        "frame": 15,
+        "bbox": [
+          828.0,
+          264.0,
+          862.0,
+          362.0
+        ],
+        "confidence": 0.6267393231391907,
+        "class": "person",
+        "frame_file": "frame_000015.jpg"
+      },
+      {
+        "frame": 20,
+        "bbox": [
+          220.0,
+          248.0,
+          236.0,
+          294.0
+        ],
+        "confidence": 0.6313648223876953,
+        "class": "person",
+        "frame_file": "frame_000020.jpg"
+      },
+      {
+        "frame": 21,
+        "bbox": [
+          194.0,
+          258.0,
+          210.0,
+          302.0
+        ],
+        "confidence": 0.4076544940471649,
+        "class": "person",
+        "frame_file": "frame_000021.jpg"
+      },
+      {
+        "frame": 23,
+        "bbox": [
+          157.0,
+          256.0,
+          177.0,
+          321.0
+        ],
+        "confidence": 0.6113221645355225,
+        "class": "person",
+        "frame_file": "frame_000023.jpg"
+      }
+    ],
+    "34": [
+      {
+        "frame": 13,
+        "bbox": [
+          632.0,
+          256.0,
+          671.0,
+          360.0
+        ],
+        "confidence": 0.528478741645813,
+        "class": "person",
+        "frame_file": "frame_000013.jpg"
+      },
+      {
+        "frame": 13,
+        "bbox": [
+          632.0,
+          256.0,
+          671.0,
+          360.0
+        ],
+        "confidence": 0.528478741645813,
+        "class": "person",
+        "frame_file": "frame_000013.jpg"
+      }
+    ],
+    "35": [
+      {
+        "frame": 13,
+        "bbox": [
+          498.0,
+          277.0,
+          528.0,
+          326.0
+        ],
+        "confidence": 0.4494238793849945,
+        "class": "person",
+        "frame_file": "frame_000013.jpg"
+      },
+      {
+        "frame": 13,
+        "bbox": [
+          498.0,
+          277.0,
+          528.0,
+          326.0
+        ],
+        "confidence": 0.4494238793849945,
+        "class": "person",
+        "frame_file": "frame_000013.jpg"
+      },
+      {
+        "frame": 16,
+        "bbox": [
+          24.0,
+          252.0,
+          44.0,
+          305.0
+        ],
+        "confidence": 0.6239262819290161,
+        "class": "person",
+        "frame_file": "frame_000016.jpg"
+      },
+      {
+        "frame": 17,
+        "bbox": [
+          493.0,
+          255.0,
+          506.0,
+          293.0
+        ],
+        "confidence": 0.5250064134597778,
+        "class": "person",
+        "frame_file": "frame_000017.jpg"
+      },
+      {
+        "frame": 18,
+        "bbox": [
+          756.0,
+          262.0,
+          779.0,
+          322.0
+        ],
+        "confidence": 0.4876115620136261,
+        "class": "person",
+        "frame_file": "frame_000018.jpg"
+      },
+      {
+        "frame": 19,
+        "bbox": [
+          852.0,
+          273.0,
+          883.0,
+          354.0
+        ],
+        "confidence": 0.7755722403526306,
+        "class": "person",
+        "frame_file": "frame_000019.jpg"
+      },
+      {
+        "frame": 21,
+        "bbox": [
+          859.0,
+          290.0,
+          886.0,
+          345.0
+        ],
+        "confidence": 0.40430229902267456,
+        "class": "person",
+        "frame_file": "frame_000021.jpg"
+      }
+    ],
+    "36": [
+      {
+        "frame": 13,
+        "bbox": [
+          315.0,
+          243.0,
+          334.0,
+          297.0
+        ],
+        "confidence": 0.4388722777366638,
+        "class": "person",
+        "frame_file": "frame_000013.jpg"
+      },
+      {
+        "frame": 13,
+        "bbox": [
+          315.0,
+          243.0,
+          334.0,
+          297.0
+        ],
+        "confidence": 0.4388722777366638,
+        "class": "person",
+        "frame_file": "frame_000013.jpg"
+      },
+      {
+        "frame": 15,
+        "bbox": [
+          697.0,
+          258.0,
+          723.0,
+          337.0
+        ],
+        "confidence": 0.7597193121910095,
+        "class": "person",
+        "frame_file": "frame_000015.jpg"
+      },
+      {
+        "frame": 16,
+        "bbox": [
+          865.0,
+          272.0,
+          906.0,
+          387.0
+        ],
+        "confidence": 0.6897597312927246,
+        "class": "person",
+        "frame_file": "frame_000016.jpg"
+      },
+      {
+        "frame": 18,
+        "bbox": [
+          780.0,
+          262.0,
+          802.0,
+          335.0
+        ],
+        "confidence": 0.7058132886886597,
+        "class": "person",
+        "frame_file": "frame_000018.jpg"
+      },
+      {
+        "frame": 19,
+        "bbox": [
+          901.0,
+          271.0,
+          936.0,
+          381.0
+        ],
+        "confidence": 0.8016874194145203,
+        "class": "person",
+        "frame_file": "frame_000019.jpg"
+      },
+      {
+        "frame": 21,
+        "bbox": [
+          856.0,
+          290.0,
+          889.0,
+          364.0
+        ],
+        "confidence": 0.42051997780799866,
+        "class": "person",
+        "frame_file": "frame_000021.jpg"
+      }
+    ],
+    "37": [
+      {
+        "frame": 13,
+        "bbox": [
+          351.0,
+          243.0,
+          373.0,
+          301.0
+        ],
+        "confidence": 0.43032127618789673,
+        "class": "person",
+        "frame_file": "frame_000013.jpg"
+      },
+      {
+        "frame": 13,
+        "bbox": [
+          351.0,
+          243.0,
+          373.0,
+          301.0
+        ],
+        "confidence": 0.43032127618789673,
+        "class": "person",
+        "frame_file": "frame_000013.jpg"
+      },
+      {
+        "frame": 14,
+        "bbox": [
+          608.0,
+          250.0,
+          629.0,
+          319.0
+        ],
+        "confidence": 0.5026823282241821,
+        "class": "person",
+        "frame_file": "frame_000014.jpg"
+      },
+      {
+        "frame": 15,
+        "bbox": [
+          775.0,
+          261.0,
+          799.0,
+          356.0
+        ],
+        "confidence": 0.6184433102607727,
+        "class": "person",
+        "frame_file": "frame_000015.jpg"
+      },
+      {
+        "frame": 18,
+        "bbox": [
+          569.0,
+          262.0,
+          593.0,
+          326.0
+        ],
+        "confidence": 0.6733483672142029,
+        "class": "person",
+        "frame_file": "frame_000018.jpg"
+      },
+      {
+        "frame": 19,
+        "bbox": [
+          646.0,
+          264.0,
+          668.0,
+          322.0
+        ],
+        "confidence": 0.6693345308303833,
+        "class": "person",
+        "frame_file": "frame_000019.jpg"
+      },
+      {
+        "frame": 20,
+        "bbox": [
+          457.0,
+          274.0,
+          481.0,
+          328.0
+        ],
+        "confidence": 0.615400493144989,
+        "class": "person",
+        "frame_file": "frame_000020.jpg"
+      },
+      {
+        "frame": 21,
+        "bbox": [
+          399.0,
+          284.0,
+          433.0,
+          360.0
+        ],
+        "confidence": 0.7421354055404663,
+        "class": "person",
+        "frame_file": "frame_000021.jpg"
+      },
+      {
+        "frame": 22,
+        "bbox": [
+          289.0,
+          306.0,
+          330.0,
+          404.0
+        ],
+        "confidence": 0.7036743760108948,
+        "class": "person",
+        "frame_file": "frame_000022.jpg"
+      },
+      {
+        "frame": 23,
+        "bbox": [
+          275.0,
+          313.0,
+          328.0,
+          447.0
+        ],
+        "confidence": 0.8024023771286011,
+        "class": "person",
+        "frame_file": "frame_000023.jpg"
+      },
+      {
+        "frame": 24,
+        "bbox": [
+          12.0,
+          367.0,
+          106.0,
+          539.0
+        ],
+        "confidence": 0.6364572048187256,
+        "class": "person",
+        "frame_file": "frame_000024.jpg"
+      }
+    ],
+    "38": [
+      {
+        "frame": 15,
+        "bbox": [
+          669.0,
+          254.0,
+          692.0,
+          317.0
+        ],
+        "confidence": 0.4415510892868042,
+        "class": "person",
+        "frame_file": "frame_000015.jpg"
+      },
+      {
+        "frame": 15,
+        "bbox": [
+          669.0,
+          254.0,
+          692.0,
+          317.0
+        ],
+        "confidence": 0.4415510892868042,
+        "class": "person",
+        "frame_file": "frame_000015.jpg"
+      },
+      {
+        "frame": 16,
+        "bbox": [
+          775.0,
+          259.0,
+          803.0,
+          346.0
+        ],
+        "confidence": 0.5136303901672363,
+        "class": "person",
+        "frame_file": "frame_000016.jpg"
+      },
+      {
+        "frame": 17,
+        "bbox": [
+          894.0,
+          264.0,
+          927.0,
+          370.0
+        ],
+        "confidence": 0.4086136221885681,
+        "class": "person",
+        "frame_file": "frame_000017.jpg"
+      },
+      {
+        "frame": 20,
+        "bbox": [
+          132.0,
+          256.0,
+          148.0,
+          296.0
+        ],
+        "confidence": 0.4398772716522217,
+        "class": "person",
+        "frame_file": "frame_000020.jpg"
+      },
+      {
+        "frame": 21,
+        "bbox": [
+          137.0,
+          258.0,
+          154.0,
+          310.0
+        ],
+        "confidence": 0.40957263112068176,
+        "class": "person",
+        "frame_file": "frame_000021.jpg"
+      },
+      {
+        "frame": 22,
+        "bbox": [
+          48.0,
+          271.0,
+          71.0,
+          332.0
+        ],
+        "confidence": 0.48940619826316833,
+        "class": "person",
+        "frame_file": "frame_000022.jpg"
+      }
+    ],
+    "39": [
+      {
+        "frame": 16,
+        "bbox": [
+          61.0,
+          245.0,
+          77.0,
+          301.0
+        ],
+        "confidence": 0.49224206805229187,
+        "class": "person",
+        "frame_file": "frame_000016.jpg"
+      },
+      {
+        "frame": 16,
+        "bbox": [
+          61.0,
+          245.0,
+          77.0,
+          301.0
+        ],
+        "confidence": 0.49224206805229187,
+        "class": "person",
+        "frame_file": "frame_000016.jpg"
+      },
+      {
+        "frame": 20,
+        "bbox": [
+          495.0,
+          275.0,
+          514.0,
+          327.0
+        ],
+        "confidence": 0.4817137122154236,
+        "class": "person",
+        "frame_file": "frame_000020.jpg"
+      },
+      {
+        "frame": 21,
+        "bbox": [
+          450.0,
+          289.0,
+          475.0,
+          353.0
+        ],
+        "confidence": 0.6899126172065735,
+        "class": "person",
+        "frame_file": "frame_000021.jpg"
+      },
+      {
+        "frame": 22,
+        "bbox": [
+          366.0,
+          303.0,
+          406.0,
+          388.0
+        ],
+        "confidence": 0.7418279051780701,
+        "class": "person",
+        "frame_file": "frame_000022.jpg"
+      }
+    ],
+    "40": [
+      {
+        "frame": 16,
+        "bbox": [
+          695.0,
+          251.0,
+          716.0,
+          313.0
+        ],
+        "confidence": 0.44233405590057373,
+        "class": "person",
+        "frame_file": "frame_000016.jpg"
+      },
+      {
+        "frame": 16,
+        "bbox": [
+          695.0,
+          251.0,
+          716.0,
+          313.0
+        ],
+        "confidence": 0.44233405590057373,
+        "class": "person",
+        "frame_file": "frame_000016.jpg"
+      },
+      {
+        "frame": 17,
+        "bbox": [
+          802.0,
+          261.0,
+          825.0,
+          342.0
+        ],
+        "confidence": 0.4905819594860077,
+        "class": "person",
+        "frame_file": "frame_000017.jpg"
+      }
+    ],
+    "41": [
+      {
+        "frame": 16,
+        "bbox": [
+          799.0,
+          262.0,
+          821.0,
+          343.0
+        ],
+        "confidence": 0.44158411026000977,
+        "class": "person",
+        "frame_file": "frame_000016.jpg"
+      },
+      {
+        "frame": 16,
+        "bbox": [
+          799.0,
+          262.0,
+          821.0,
+          343.0
+        ],
+        "confidence": 0.44158411026000977,
+        "class": "person",
+        "frame_file": "frame_000016.jpg"
+      },
+      {
+        "frame": 17,
+        "bbox": [
+          926.0,
+          270.0,
+          960.0,
+          389.0
+        ],
+        "confidence": 0.4740017354488373,
+        "class": "person",
+        "frame_file": "frame_000017.jpg"
+      },
+      {
+        "frame": 18,
+        "bbox": [
+          934.0,
+          272.0,
+          960.0,
+          390.0
+        ],
+        "confidence": 0.5607699155807495,
+        "class": "person",
+        "frame_file": "frame_000018.jpg"
+      },
+      {
+        "frame": 20,
+        "bbox": [
+          148.0,
+          250.0,
+          166.0,
+          299.0
+        ],
+        "confidence": 0.486086905002594,
+        "class": "person",
+        "frame_file": "frame_000020.jpg"
+      },
+      {
+        "frame": 21,
+        "bbox": [
+          91.0,
+          256.0,
+          116.0,
+          317.0
+        ],
+        "confidence": 0.5875133872032166,
+        "class": "person",
+        "frame_file": "frame_000021.jpg"
+      },
+      {
+        "frame": 22,
+        "bbox": [
+          1.0,
+          264.0,
+          32.0,
+          335.0
+        ],
+        "confidence": 0.5045598149299622,
+        "class": "person",
+        "frame_file": "frame_000022.jpg"
+      }
+    ],
+    "42": [
+      {
+        "frame": 17,
+        "bbox": [
+          523.0,
+          248.0,
+          539.0,
+          294.0
+        ],
+        "confidence": 0.47963806986808777,
+        "class": "person",
+        "frame_file": "frame_000017.jpg"
+      },
+      {
+        "frame": 17,
+        "bbox": [
+          523.0,
+          248.0,
+          539.0,
+          294.0
+        ],
+        "confidence": 0.47963806986808777,
+        "class": "person",
+        "frame_file": "frame_000017.jpg"
+      },
+      {
+        "frame": 19,
+        "bbox": [
+          561.0,
+          257.0,
+          577.0,
+          301.0
+        ],
+        "confidence": 0.5751454830169678,
+        "class": "person",
+        "frame_file": "frame_000019.jpg"
+      },
+      {
+        "frame": 20,
+        "bbox": [
+          578.0,
+          257.0,
+          597.0,
+          310.0
+        ],
+        "confidence": 0.5891228318214417,
+        "class": "person",
+        "frame_file": "frame_000020.jpg"
+      },
+      {
+        "frame": 21,
+        "bbox": [
+          602.0,
+          261.0,
+          622.0,
+          329.0
+        ],
+        "confidence": 0.6358565092086792,
+        "class": "person",
+        "frame_file": "frame_000021.jpg"
+      },
+      {
+        "frame": 22,
+        "bbox": [
+          616.0,
+          268.0,
+          641.0,
+          340.0
+        ],
+        "confidence": 0.457885205745697,
+        "class": "person",
+        "frame_file": "frame_000022.jpg"
+      },
+      {
+        "frame": 23,
+        "bbox": [
+          91.0,
+          303.0,
+          141.0,
+          421.0
+        ],
+        "confidence": 0.47039106488227844,
+        "class": "person",
+        "frame_file": "frame_000023.jpg"
+      },
+      {
+        "frame": 24,
+        "bbox": [
+          753.0,
+          268.0,
+          774.0,
+          322.0
+        ],
+        "confidence": 0.6866155862808228,
+        "class": "person",
+        "frame_file": "frame_000024.jpg"
+      }
+    ],
+    "43": [
+      {
+        "frame": 17,
+        "bbox": [
+          492.0,
+          256.0,
+          509.0,
+          298.0
+        ],
+        "confidence": 0.4305731952190399,
+        "class": "person",
+        "frame_file": "frame_000017.jpg"
+      },
+      {
+        "frame": 17,
+        "bbox": [
+          492.0,
+          256.0,
+          509.0,
+          298.0
+        ],
+        "confidence": 0.4305731952190399,
+        "class": "person",
+        "frame_file": "frame_000017.jpg"
+      },
+      {
+        "frame": 18,
+        "bbox": [
+          504.0,
+          261.0,
+          517.0,
+          302.0
+        ],
+        "confidence": 0.5284027457237244,
+        "class": "person",
+        "frame_file": "frame_000018.jpg"
+      },
+      {
+        "frame": 19,
+        "bbox": [
+          694.0,
+          269.0,
+          712.0,
+          316.0
+        ],
+        "confidence": 0.7653607726097107,
+        "class": "person",
+        "frame_file": "frame_000019.jpg"
+      },
+      {
+        "frame": 20,
+        "bbox": [
+          749.0,
+          273.0,
+          768.0,
+          320.0
+        ],
+        "confidence": 0.6362485289573669,
+        "class": "person",
+        "frame_file": "frame_000020.jpg"
+      },
+      {
+        "frame": 21,
+        "bbox": [
+          828.0,
+          289.0,
+          860.0,
+          365.0
+        ],
+        "confidence": 0.5816250443458557,
+        "class": "person",
+        "frame_file": "frame_000021.jpg"
+      }
+    ],
+    "44": [
+      {
+        "frame": 18,
+        "bbox": [
+          610.0,
+          262.0,
+          625.0,
+          301.0
+        ],
+        "confidence": 0.507116973400116,
+        "class": "person",
+        "frame_file": "frame_000018.jpg"
+      },
+      {
+        "frame": 18,
+        "bbox": [
+          610.0,
+          262.0,
+          625.0,
+          301.0
+        ],
+        "confidence": 0.507116973400116,
+        "class": "person",
+        "frame_file": "frame_000018.jpg"
+      },
+      {
+        "frame": 19,
+        "bbox": [
+          674.0,
+          269.0,
+          691.0,
+          315.0
+        ],
+        "confidence": 0.612360417842865,
+        "class": "person",
+        "frame_file": "frame_000019.jpg"
+      },
+      {
+        "frame": 20,
+        "bbox": [
+          103.0,
+          248.0,
+          119.0,
+          294.0
+        ],
+        "confidence": 0.6633110642433167,
+        "class": "person",
+        "frame_file": "frame_000020.jpg"
+      },
+      {
+        "frame": 21,
+        "bbox": [
+          170.0,
+          254.0,
+          185.0,
+          300.0
+        ],
+        "confidence": 0.45629948377609253,
+        "class": "person",
+        "frame_file": "frame_000021.jpg"
+      },
+      {
+        "frame": 22,
+        "bbox": [
+          114.0,
+          257.0,
+          131.0,
+          305.0
+        ],
+        "confidence": 0.5854906439781189,
+        "class": "person",
+        "frame_file": "frame_000022.jpg"
+      }
+    ],
+    "45": [
+      {
+        "frame": 19,
+        "bbox": [
+          537.0,
+          252.0,
+          558.0,
+          326.0
+        ],
+        "confidence": 0.5361226201057434,
+        "class": "person",
+        "frame_file": "frame_000019.jpg"
+      },
+      {
+        "frame": 19,
+        "bbox": [
+          537.0,
+          252.0,
+          558.0,
+          326.0
+        ],
+        "confidence": 0.5361226201057434,
+        "class": "person",
+        "frame_file": "frame_000019.jpg"
+      },
+      {
+        "frame": 20,
+        "bbox": [
+          555.0,
+          259.0,
+          579.0,
+          328.0
+        ],
+        "confidence": 0.47296929359436035,
+        "class": "person",
+        "frame_file": "frame_000020.jpg"
+      }
+    ],
+    "46": [
+      {
+        "frame": 20,
+        "bbox": [
+          714.0,
+          268.0,
+          746.0,
+          336.0
+        ],
+        "confidence": 0.4647946357727051,
+        "class": "person",
+        "frame_file": "frame_000020.jpg"
+      },
+      {
+        "frame": 20,
+        "bbox": [
+          714.0,
+          268.0,
+          746.0,
+          336.0
+        ],
+        "confidence": 0.4647946357727051,
+        "class": "person",
+        "frame_file": "frame_000020.jpg"
+      },
+      {
+        "frame": 23,
+        "bbox": [
+          88.0,
+          304.0,
+          139.0,
+          469.0
+        ],
+        "confidence": 0.621414065361023,
+        "class": "person",
+        "frame_file": "frame_000023.jpg"
+      }
+    ],
+    "47": [
+      {
+        "frame": 20,
+        "bbox": [
+          724.0,
+          269.0,
+          747.0,
+          336.0
+        ],
+        "confidence": 0.43922489881515503,
+        "class": "person",
+        "frame_file": "frame_000020.jpg"
+      },
+      {
+        "frame": 20,
+        "bbox": [
+          724.0,
+          269.0,
+          747.0,
+          336.0
+        ],
+        "confidence": 0.43922489881515503,
+        "class": "person",
+        "frame_file": "frame_000020.jpg"
+      },
+      {
+        "frame": 21,
+        "bbox": [
+          264.0,
+          267.0,
+          289.0,
+          334.0
+        ],
+        "confidence": 0.5415209531784058,
+        "class": "person",
+        "frame_file": "frame_000021.jpg"
+      },
+      {
+        "frame": 22,
+        "bbox": [
+          195.0,
+          282.0,
+          226.0,
+          372.0
+        ],
+        "confidence": 0.6925150752067566,
+        "class": "person",
+        "frame_file": "frame_000022.jpg"
+      }
+    ],
+    "48": [
+      {
+        "frame": 20,
+        "bbox": [
+          908.0,
+          294.0,
+          928.0,
+          331.0
+        ],
+        "confidence": 0.4185151159763336,
+        "class": "person",
+        "frame_file": "frame_000020.jpg"
+      },
+      {
+        "frame": 20,
+        "bbox": [
+          908.0,
+          294.0,
+          928.0,
+          331.0
+        ],
+        "confidence": 0.4185151159763336,
+        "class": "person",
+        "frame_file": "frame_000020.jpg"
+      }
+    ],
+    "49": [
+      {
+        "frame": 21,
+        "bbox": [
+          527.0,
+          283.0,
+          551.0,
+          358.0
+        ],
+        "confidence": 0.6487528681755066,
+        "class": "person",
+        "frame_file": "frame_000021.jpg"
+      },
+      {
+        "frame": 21,
+        "bbox": [
+          527.0,
+          283.0,
+          551.0,
+          358.0
+        ],
+        "confidence": 0.6487528681755066,
+        "class": "person",
+        "frame_file": "frame_000021.jpg"
+      },
+      {
+        "frame": 22,
+        "bbox": [
+          432.0,
+          294.0,
+          461.0,
+          393.0
+        ],
+        "confidence": 0.7305323481559753,
+        "class": "person",
+        "frame_file": "frame_000022.jpg"
+      }
+    ],
+    "50": [
+      {
+        "frame": 21,
+        "bbox": [
+          756.0,
+          285.0,
+          779.0,
+          339.0
+        ],
+        "confidence": 0.5517185926437378,
+        "class": "person",
+        "frame_file": "frame_000021.jpg"
+      },
+      {
+        "frame": 21,
+        "bbox": [
+          756.0,
+          285.0,
+          779.0,
+          339.0
+        ],
+        "confidence": 0.5517185926437378,
+        "class": "person",
+        "frame_file": "frame_000021.jpg"
+      },
+      {
+        "frame": 23,
+        "bbox": [
+          896.0,
+          297.0,
+          931.0,
+          375.0
+        ],
+        "confidence": 0.6898953914642334,
+        "class": "person",
+        "frame_file": "frame_000023.jpg"
+      }
+    ],
+    "51": [
+      {
+        "frame": 21,
+        "bbox": [
+          116.0,
+          257.0,
+          134.0,
+          307.0
+        ],
+        "confidence": 0.41887030005455017,
+        "class": "person",
+        "frame_file": "frame_000021.jpg"
+      },
+      {
+        "frame": 21,
+        "bbox": [
+          116.0,
+          257.0,
+          134.0,
+          307.0
+        ],
+        "confidence": 0.41887030005455017,
+        "class": "person",
+        "frame_file": "frame_000021.jpg"
+      },
+      {
+        "frame": 22,
+        "bbox": [
+          234.0,
+          260.0,
+          250.0,
+          309.0
+        ],
+        "confidence": 0.43619394302368164,
+        "class": "person",
+        "frame_file": "frame_000022.jpg"
+      }
+    ],
+    "52": [
+      {
+        "frame": 22,
+        "bbox": [
+          88.0,
+          256.0,
+          111.0,
+          317.0
+        ],
+        "confidence": 0.5049710869789124,
+        "class": "person",
+        "frame_file": "frame_000022.jpg"
+      },
+      {
+        "frame": 22,
+        "bbox": [
+          88.0,
+          256.0,
+          111.0,
+          317.0
+        ],
+        "confidence": 0.5049710869789124,
+        "class": "person",
+        "frame_file": "frame_000022.jpg"
+      }
+    ],
+    "53": [
+      {
+        "frame": 22,
+        "bbox": [
+          84.0,
+          256.0,
+          106.0,
+          319.0
+        ],
+        "confidence": 0.4376582205295563,
+        "class": "person",
+        "frame_file": "frame_000022.jpg"
+      },
+      {
+        "frame": 22,
+        "bbox": [
+          84.0,
+          256.0,
+          106.0,
+          319.0
+        ],
+        "confidence": 0.4376582205295563,
+        "class": "person",
+        "frame_file": "frame_000022.jpg"
+      },
+      {
+        "frame": 24,
+        "bbox": [
+          897.0,
+          250.0,
+          915.0,
+          295.0
+        ],
+        "confidence": 0.48659488558769226,
+        "class": "person",
+        "frame_file": "frame_000024.jpg"
+      }
+    ],
+    "54": [
+      {
+        "frame": 23,
+        "bbox": [
+          737.0,
+          255.0,
+          755.0,
+          309.0
+        ],
+        "confidence": 0.597981333732605,
+        "class": "person",
+        "frame_file": "frame_000023.jpg"
+      },
+      {
+        "frame": 23,
+        "bbox": [
+          737.0,
+          255.0,
+          755.0,
+          309.0
+        ],
+        "confidence": 0.597981333732605,
+        "class": "person",
+        "frame_file": "frame_000023.jpg"
+      }
+    ]
+  }
+}
