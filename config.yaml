@@ -1,0 +1,27 @@
+streams:
+  - id: default_cam
+    source: "data/sample_videos/clip.mp4"
+    roi_polygons:
+      restricted_zone:
+        - [100, 100]
+        - [500, 100]
+        - [500, 500]
+        - [100, 500]
+    loiter_seconds: 20
+    crowd_threshold: 8
+models:
+  yolo: "yolov8n.pt"
+  arcface: "buffalo_l"
+paths:
+  out_dir: "data/outputs"
+  enroll_dir: "data/enrollments"
+  crops_dir: "data/crops"
+matching:
+  face_topk: 5
+  face_thr: 0.35
+anpr:
+  min_conf: 0.5
+  aggregation_window: 15
+events:
+  write_jsonl: true
+  write_db: true

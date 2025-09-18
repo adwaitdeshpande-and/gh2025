@@ -18,3 +18,8 @@ pycryptodome
 easyocr
 pytesseract
 motmetrics
+fastapi
+uvicorn
+pydantic
+insightface
+onnxruntime
